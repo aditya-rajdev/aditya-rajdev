@@ -12,24 +12,14 @@ I enjoy building practical software products, developing cross-platform mobile a
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-**Languages**
-- Dart
-- Java
-- Kotlin
-- Python
-
-**Development**
-- Flutter
-- Android Development
-- REST APIs
-
-**Tools**
-- Git
-- GitHub
-- Android Studio
-- VS Code
+| Languages | Development | Tools |
+|---|---|---|
+| Dart | Flutter | Git |
+| Java | Android Development | GitHub |
+| Kotlin | REST APIs | Android Studio |
+| Python | | VS Code |
 
 ---
 
