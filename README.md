@@ -12,25 +12,48 @@ I enjoy building practical software products, developing cross-platform mobile a
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ TECH STACK
 
-| Languages | Development | Tools |
-|---|---|---|
-| Dart | Flutter | Git |
-| Java | Android Development | GitHub |
-| Kotlin | REST APIs | Android Studio |
-| Python | | VS Code |
+<table>
+<tr>
+<td align="center" bgcolor="#B8F36B"><b>LANGUAGES</b></td>
+<td align="center" bgcolor="#FFB4C8"><b>DEVELOPMENT</b></td>
+<td align="center" bgcolor="#A9D8FF"><b>TOOLS</b></td>
+</tr>
+<tr>
+<td align="center">
 
----
+`Dart`
 
-## 🚀 What I'm Building
+`Java`
 
-| Project | Description |
-|---|---|
-| JewelSetu | Digital ledger and management software for jewellery shops |
-| Study Saathi | Education-focused mobile application |
-| ID Card Studio | Student ID card management and generation software |
+`Kotlin`
 
+`Python`
+
+</td>
+<td align="center">
+
+`Flutter`
+
+`Android`
+
+`REST APIs`
+
+</td>
+<td align="center">
+
+`Git`
+
+`GitHub`
+
+`Android Studio`
+
+`VS Code`
+
+</td>
+</tr>
+</table>
 ---
 
 ## 📚 Current Learning
